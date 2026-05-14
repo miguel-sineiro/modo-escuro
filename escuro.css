@@ -1,0 +1,33 @@
+body {
+    font-family: sans-serif;
+    background-color: #1a1a2e; 
+    color: #e0e0e0; 
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #16213e;
+}
+
+.btn-modo {
+    text-decoration: none;
+    padding: 8px 15px;
+    background: #0f3460;
+    color: #ffffff;
+    border-radius: 5px;
+}
+
+article {
+    margin-top: 20px;
+    padding: 15px;
+    background: #16213e;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #e94560; 
+}

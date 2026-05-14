@@ -1,0 +1,29 @@
+body {
+    font-family: sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #eee;
+}
+
+.btn-modo {
+    text-decoration: none;
+    padding: 8px 15px;
+    background: #eeeeee;
+    color: #333;
+    border-radius: 5px;
+}
+
+article {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
